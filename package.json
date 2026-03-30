@@ -57,7 +57,7 @@
     "hast-util-to-jsx-runtime": "^2.3.2",
     "lucide-react": "^0.453.0",
     "nanoid": "^5.0.8",
-    "next": "^15.0.3",
+    "next": "15.0.7",
     "next-themes": "^0.2.1",
     "prettier": "^3.3.3",
     "prettier-plugin-tailwindcss": "^0.6.8",
